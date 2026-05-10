@@ -1,0 +1,8 @@
+# Data — generated/downloaded, not versioned (raw dumps are multi-GB)
+DATA/*.json
+DATA/*.db
+DATA/*.db-wal
+DATA/*.db-shm
+
+# Virtual environment
+.venv/
