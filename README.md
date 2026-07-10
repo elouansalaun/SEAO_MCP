@@ -179,4 +179,4 @@ flowchart LR
 - **The filter decides the scope.** A security tender with an unusual title and no security product code will be missed.
 
 ## Example
-<img src="figures/Exemple_Prompt.png" width="99%" alt="Claude answering questions about the Sûreté du Québec's guarding contracts and Charco Industries' bidding history, using the seao tools">
+<img src="images/Exemple_Prompt.png" width="99%" alt="Claude answering questions about the Sûreté du Québec's guarding contracts and Charco Industries' bidding history, using the seao tools">
